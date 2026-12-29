@@ -1,0 +1,28 @@
+name: tests
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+jobs:
+  suites:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Advanced LLM Academy suites (pygame stubbed)
+        run: |
+          if [ -f tests/test_advanced_llm_core.py ]; then
+            python3 tests/test_advanced_llm_core.py
+            python3 tests/test_advanced_llm_challenges.py
+            python3 tests/test_integration_real_state.py
+          else
+            echo "no advanced python suites on this branch"
+          fi
+      - name: Web build suites (node, headless DOM stubs)
+        run: |
+          if [ -f tests/test-sims.js ]; then
+            for t in tests/test-*.js; do node "$t"; done
+          else
+            echo "no web suites on this branch"
+          fi
