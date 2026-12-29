@@ -31,6 +31,10 @@ class CodingChallengeState(BaseState):
             "perceptron_complete": PerceptronSimple,
             "forward_pass_flow": ForwardPassChallenge
         }
+
+        # Agent Team Academy expansion (levels 7-12): additive merge
+        from ..challenges.agent_team.registry import CHALLENGES
+        self.challenges.update(CHALLENGES)
     
     def enter(self):
         """Initialize the current challenge"""
