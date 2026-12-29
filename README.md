@@ -18,13 +18,15 @@ An educational RPG game that teaches neural network concepts through interactive
 
 Levels 7-12, the **Agent Team Academy** expansion, extend the journey to modern multi-agent LLM concepts: next-token prediction and temperature, prompt engineering, tool use and least privilege, agent team topologies, correlated vs independent verification, and error cascades after self-correction.
 
+Levels 13-18, the **Advanced LLM Academy**, go inside the models themselves: embeddings and cosine similarity, softmax attention, retrieval-augmented grounding, catastrophic forgetting, reward hacking, and context-window limits.
+
 ## 🎯 What You'll Learn
 
 ### 📚 Neural Network Fundamentals
 - **Foundation Concepts**: Neurons, weights, bias, activation functions
 - **Network Building**: Perceptrons and forward propagation
 - **Interactive Learning**: Real-time parameter adjustment and visualization
-- **Progressive Difficulty**: 12 levels covering core and modern LLM concepts
+- **Progressive Difficulty**: 18 levels covering core and modern LLM concepts
 
 ### 🤖 Agent Team Academy (Levels 7-12)
 - **Token Tower**: next-token prediction and temperature (live distribution)
@@ -34,10 +36,18 @@ Levels 7-12, the **Agent Team Academy** expansion, extend the journey to modern 
 - **Verification Valley**: retry loops, correlated vs independent reviewers
 - **Cascade Caverns**: error persistence after self-correction
 
+### 🧠 Advanced LLM Academy (Levels 13-18)
+- **Embedding Caverns**: cosine similarity and nearest neighbors
+- **Attention Atoll**: softmax attention over queries, keys and values
+- **Retrieval Rift**: RAG grounding vs hallucination
+- **Fine-Tune Foundry**: catastrophic forgetting and replay
+- **Alignment Ascent**: reward hacking, proxy vs true objectives
+- **Context Cliffs**: context windows and lost-in-the-middle
+
 ### 🎮 Interactive Learning Features
 - **Real-Time Visualization**: Watch neural networks compute as you adjust parameters
 - **Educational Challenges**: Step-by-step learning with immediate feedback
-- **Progressive Levels**: 12 levels from basic neurons to multi-agent error cascades
+- **Progressive Levels**: 18 levels from basic neurons to reward hacking and context cliffs
 - **Visual Feedback**: See how changes affect network behavior instantly
 
 ## 🚀 Quick Start
