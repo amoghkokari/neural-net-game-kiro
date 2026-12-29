@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### ➕ Added
+- **Agent Team Academy expansion (levels 7-12)**: six new levels teaching modern multi-agent LLM concepts: next-token prediction and temperature, prompt engineering, tool use and least privilege, agent team topologies, verification (correlated vs independent reviewers), and error persistence after self-correction. New `src/challenges/agent_team/` package with a pure-stdlib simulation core, 52 headless tests, and additive integration into the level, coding-challenge and world-map states.
+
 ### Planned Features
 - Additional neural network concepts and challenges
 - Enhanced visualizations and interactive elements
