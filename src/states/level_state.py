@@ -97,6 +97,10 @@ class LevelState(BaseState):
                 "concept": "Learn how a single neuron makes binary decisions"
             }
         }
+
+        # Agent Team Academy expansion (levels 7-12): additive merge
+        from ..challenges.agent_team.registry import LEVEL_CONTENT
+        self.level_content.update(LEVEL_CONTENT)
     
     def enter(self):
         """Called when entering the level"""

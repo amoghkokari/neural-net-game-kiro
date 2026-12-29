@@ -16,18 +16,28 @@
 
 An educational RPG game that teaches neural network concepts through interactive challenges and visualizations. Learn fundamental neural network concepts including neurons, weights, bias, activation functions, and forward propagation through hands-on gameplay.
 
+Levels 7-12, the **Agent Team Academy** expansion, extend the journey to modern multi-agent LLM concepts: next-token prediction and temperature, prompt engineering, tool use and least privilege, agent team topologies, correlated vs independent verification, and error cascades after self-correction.
+
 ## 🎯 What You'll Learn
 
 ### 📚 Neural Network Fundamentals
 - **Foundation Concepts**: Neurons, weights, bias, activation functions
 - **Network Building**: Perceptrons and forward propagation
 - **Interactive Learning**: Real-time parameter adjustment and visualization
-- **Progressive Difficulty**: 6 levels covering core concepts
+- **Progressive Difficulty**: 12 levels covering core and modern LLM concepts
+
+### 🤖 Agent Team Academy (Levels 7-12)
+- **Token Tower**: next-token prediction and temperature (live distribution)
+- **Prompt Peaks**: system prompt engineering (role, task, constraints, style, examples)
+- **Tool-Use Terrain**: function calling and least privilege
+- **Team Assembly Tower**: orchestrator, specialist and critic topologies
+- **Verification Valley**: retry loops, correlated vs independent reviewers
+- **Cascade Caverns**: error persistence after self-correction
 
 ### 🎮 Interactive Learning Features
 - **Real-Time Visualization**: Watch neural networks compute as you adjust parameters
 - **Educational Challenges**: Step-by-step learning with immediate feedback
-- **Progressive Levels**: 6 levels from basic neurons to forward propagation
+- **Progressive Levels**: 12 levels from basic neurons to multi-agent error cascades
 - **Visual Feedback**: See how changes affect network behavior instantly
 
 ## 🚀 Quick Start

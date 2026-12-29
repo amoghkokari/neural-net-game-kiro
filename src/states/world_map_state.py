@@ -47,6 +47,10 @@ class WorldMapState(BaseState):
             # Final Boss
             {"name": "GPT Citadel", "pos": (700, 100), "unlocked": False, "concept": "Generative AI", "boss": "GPT Overlord", "type": "final"}
         ]
+
+        # Agent Team Academy expansion (levels 7-12): additive merge
+        from ..challenges.agent_team.registry import MAP_LEVELS
+        self.levels.extend(MAP_LEVELS)
         
         self.selected_level = 0
         self.camera_x = 0
