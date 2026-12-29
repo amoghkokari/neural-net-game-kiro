@@ -21,7 +21,9 @@ jobs:
           fi
       - name: Web build suites (node, headless DOM stubs)
         run: |
-          if [ -f tests/test-sims.js ]; then
+          if [ -f web/tests/test-sims.js ]; then
+            for t in web/tests/test-*.js; do node "$t"; done
+          elif [ -f tests/test-sims.js ]; then
             for t in tests/test-*.js; do node "$t"; done
           else
             echo "no web suites on this branch"
