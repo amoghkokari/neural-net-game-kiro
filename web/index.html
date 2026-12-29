@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neural Net Game: Agent Team Academy</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #05070d; overflow: hidden;
+    display: flex; align-items: center; justify-content: center;
+  }
+  canvas { image-rendering: auto; box-shadow: 0 0 60px rgba(30,60,150,0.25); }
+  #boot {
+    position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+    color: #8fa8d0; font-family: 'Courier New', monospace; font-size: 20px;
+    pointer-events: none; opacity: 0; transition: opacity .3s;
+  }
+</style>
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="boot">loading...</div>
+<script src="js/sims.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/levels.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
